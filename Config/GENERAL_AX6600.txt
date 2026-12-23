@@ -165,4 +165,6 @@ CONFIG_PACKAGE_iwinfo=y
 CONFIG_PACKAGE_luci-app-wireless-regdb=y
 #老优化，副作用大
 CONFIG_PACKAGE_skb_recycler=n
+# 解压工具（避免首次启动 / Plugin-AutoInstall 触发自愈在线安装）
+CONFIG_PACKAGE_unzip=y
 
