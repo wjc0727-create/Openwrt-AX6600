@@ -167,4 +167,7 @@ CONFIG_PACKAGE_luci-app-wireless-regdb=y
 CONFIG_PACKAGE_skb_recycler=n
 # 解压工具（避免首次启动 / Plugin-AutoInstall 触发自愈在线安装）
 CONFIG_PACKAGE_unzip=y
-
+# SmartDNS 及中文界面（避免首次启动缺包导致 6053 死链）
+CONFIG_PACKAGE_smartdns=y
+CONFIG_PACKAGE_luci-app-smartdns=y
+CONFIG_PACKAGE_luci-i18n-smartdns-zh-cn=y
